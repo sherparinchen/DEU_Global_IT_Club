@@ -1,0 +1,1 @@
+<?php require_once '../functions.php'; session_destroy(); header('Location: /deu_global_it_club/'); exit; ?>

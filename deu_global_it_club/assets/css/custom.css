@@ -1,0 +1,7 @@
+/* Custom styles to emulate a clean, social-ui inspired look */
+body{background:#f0f2f5;color:#111827;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;}
+.navbar-brand{font-weight:700;}
+.card{border-radius:12px;}
+.btn-primary{background:#1877f2;border-color:#1877f2;}
+img{max-width:100%;height:auto;}
+.container{max-width:1100px;}
